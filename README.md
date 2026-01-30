@@ -14,6 +14,7 @@ Each panel has a IN pinout and an OUT pinout; panels connected serially have one
 
 1. Download the Arduino IDE.
 2. 
+3.
 
 ESP board version 2.0.2
 
